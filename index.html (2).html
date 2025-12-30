@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VIP Objection Handling – Advisor Assist</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f6f8; margin:0; padding:20px; }
+    .container { max-width: 1100px; margin:auto; background:#ffffff; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    h1 { color:#4b2aad; }
+    .note { color:#555; margin-bottom:20px; }
+    .btn { display:block; width:100%; text-align:left; padding:14px; margin-top:12px; background:#4b2aad; color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:16px; }
+    .btn:hover { background:#3b2190; }
+    .content { display:none; background:#f9f9f9; padding:15px; border-radius:8px; margin-top:8px; }
+    ul { padding-left:20px; }
+    li { margin-bottom:8px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>VIP Objection Handling – Live Call Support</h1>
+  <p class="note">Click on the objection raised by the member. Use the talking points during the call.</p>
+
+  <button class="btn" onclick="toggle('think')">I need time to think</button>
+  <div class="content" id="think">
+    <ul>
+      <li>It’s an important decision, but taking time to think won’t stop strong profiles from moving forward.</li>
+      <li>Most members who say “I’ll think” come back after a month, but by then the profiles they liked are no longer active.</li>
+      <li>You don’t need to decide on marriage today—only on improving your visibility today.</li>
+      <li>The profiles you like today may not be available even after a week.</li>
+      <li>Most serious members make progress within their first 15 days.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('expensive')">It’s very expensive</button>
+  <div class="content" id="expensive">
+    <ul>
+      <li>I understand—it may feel expensive, but time lost on irrelevant profiles is even more expensive and irreversible.</li>
+      <li>This is not an expense; it’s an investment in filtering the right matches.</li>
+      <li>It saves months of browsing and emotional fatigue.</li>
+      <li>This service costs less than a short trip or dinner but gives access to serious families.</li>
+      <li>This pricing benefit is available today due to limited coupons; next month it will be standard pricing.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('parents')">I need to speak with my parents</button>
+  <div class="content" id="parents">
+    <ul>
+      <li>That’s a positive sign—most parents prefer personalized services with guided support.</li>
+      <li>I can explain the plan in simple terms so it’s easy to discuss with them.</li>
+      <li>Parents usually appreciate when serious discussions start sooner.</li>
+      <li>Paid profiles are taken more seriously by other families.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('nextmonth')">I will do it next month</button>
+  <div class="content" id="nextmonth">
+    <ul>
+      <li>The first 15 days of a profile are the most active; waiting reduces visibility.</li>
+      <li>Profiles that upgrade early receive priority responses.</li>
+      <li>Next month, the same profiles may already be in serious discussions.</li>
+      <li>Waiting doesn’t improve match quality—acting early does.</li>
+      <li>Early movers always have more choices.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('free')">Let me try free for some time</button>
+  <div class="content" id="free">
+    <ul>
+      <li>Good profiles usually filter for serious intent.</li>
+      <li>If they don’t see you, they can’t choose you.</li>
+      <li>Free works well for browsing, not for closure.</li>
+      <li>Serious members usually respond more to paid profiles.</li>
+      <li>You’ve already invested time creating a detailed profile—this is the next logical step.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('auspicious')">It’s not an auspicious time. I’ll pay next month</button>
+  <div class="content" id="auspicious">
+    <ul>
+      <li>I completely respect that. Many families start shortlisting now and initiate conversations during the auspicious window.</li>
+      <li>We’re not fixing a marriage today—we’re only preparing the ground.</li>
+      <li>If we wait till next month, you’ll start from zero while others progress.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('guarantee')">Profile guarantee</button>
+  <div class="content" id="guarantee">
+    <ul>
+      <li>We focus on quality, not quantity. Only best-matched profiles are shared.</li>
+      <li>The consultant works closely over 6 months to identify the right match.</li>
+      <li>This is a results-driven service with structured guidance.</li>
+      <li>From 15,000+ new profiles daily, only relevant ones are shared.</li>
+      <li>We have successfully arranged conference calls for 90% of members.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('self')">I will take self membership</button>
+  <div class="content" id="self">
+    <ul>
+      <li>You can continue on your own, but it usually takes 1–2 years.</li>
+      <li>With this service, the consultant handles searching, shortlisting, and connecting.</li>
+      <li>Shaadi professionally represents your profile.</li>
+      <li>This service has a higher success rate than regular membership.</li>
+      <li>Online membership is included along with VIP service.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('sample')">Need some sample profiles</button>
+  <div class="content" id="sample">
+    <ul>
+      <li>We do not share sample profiles to protect member privacy.</li>
+      <li>Once enrolled, suitable profiles will be shared by the consultant.</li>
+      <li>100% confidentiality and transparency are maintained.</li>
+      <li>You can track all consultant activity in the VIP Shaadi App.</li>
+    </ul>
+  </div>
+
+  <button class="btn" onclick="toggle('refund')">Asking for refund</button>
+  <div class="content" id="refund">
+    <ul>
+      <li>Refunds are not applicable as this is a 6-month guided service.</li>
+      <li>A dedicated consultant actively works with you during this period.</li>
+      <li>You only make final decisions; all groundwork is handled by the consultant.</li>
+      <li>90% of members have successfully had conference calls arranged.</li>
+      <li>This is an outcome-oriented service with transparent tracking.</li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+  function toggle(id) {
+    const sections = document.querySelectorAll('.content');
+    sections.forEach(sec => { if (sec.id !== id) sec.style.display = 'none'; });
+    const el = document.getElementById(id);
+    el.style.display = el.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+</body>
+</html>
